@@ -1,0 +1,11 @@
+[package]
+name = "hantek6022-studio"
+version = "0.7.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+eframe = "0.31.1"
+egui = "0.31.1"
+nusb = "0.2.9"
+png = "0.17"

@@ -1,0 +1,22 @@
+; fx2lafw 16 通道逻辑分析仪的 WinUSB 绑定
+; 由 OpenHantek.inf 的写法改来（只改硬件 ID，不含任何二进制）
+[Version]
+Signature = "$Windows NT$"
+Class = USBDevice
+ClassGuid = {88BAE032-5A81-49F0-BC3D-A4FF138216D6}
+Provider = "sigrok"
+DriverVer = 12/14/2026, 1.0.0.0
+
+[Manufacturer]
+"sigrok" = Device, NTamd64
+
+[Device.NTamd64]
+"sigrok FX2 16ch Logic Analyzer" = Install, USB\VID_1D50&PID_608D
+
+[Install]
+Include = WinUSB.inf
+Needs = WinUSB.NT
+
+[Install.Services]
+Include = WinUSB.inf
+Needs = WinUSB.NT.Services
